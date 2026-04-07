@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Environment variables (keep .env.example instead)
+.env
+
+# Node.js
+node_modules/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Data files (keep originals, ignore generated)
+data/*.bin
+data/*.json
+!data/.gitkeep
+
+# Cache
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# MCP build
+12306-mcp/node_modules/
+china-policy-mcp/node_modules/
+suncture-mcp/node_modules/

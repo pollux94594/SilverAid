@@ -1,0 +1,57 @@
+# 银发Agent助手 - Python依赖
+# 安装命令: pip install -r requirements.txt
+
+# Web框架
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+starlette>=0.27.0
+
+# LangChain 核心
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-openai>=0.0.5
+
+# MCP服务
+fastmcp>=2.8.0
+
+# 数据处理
+pydantic>=2.0.0
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
+python-dateutil>=2.8.0
+pytz>=2023.3
+orjson>=3.8.0
+
+# 向量数据库
+faiss-cpu>=1.7.4
+
+# 阿里云服务
+dashscope>=1.20.0
+
+# 音频处理
+numpy>=1.24.0
+
+# HTTP客户端
+httpx>=0.24.0
+aiohttp>=3.8.0
+requests>=2.31.0
+requests-toolbelt>=1.0.0
+
+# 航班查询相关 - DrissionPage用于网页自动化
+DrissionPage>=4.0.0
+selenium>=4.0.0
+geopy>=2.3.0
+
+# 其他工具
+tenacity>=8.2.0
+tiktoken>=0.4.0
+tqdm>=4.65.0
+pyperclip>=1.8.0
+
+# Windows兼容
+pywin32>=300
+colorama>=0.4.0
+
+# 编码处理
+jiter>=0.1.0
+jsonpatch>=1.33
