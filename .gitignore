@@ -41,7 +41,3 @@ data/*.json
 .pytest_cache/
 .mypy_cache/
 
-# MCP build
-12306-mcp/node_modules/
-china-policy-mcp/node_modules/
-suncture-mcp/node_modules/
